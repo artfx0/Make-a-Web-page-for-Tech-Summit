@@ -1,0 +1,122 @@
+:root {
+  --blue: #0d6efd;
+  --page-bg: #f5f6f8;
+  --card-radius: 10px;
+}
+
+.bg-page {
+  background: var(--page-bg);
+}
+
+/* LOCK SCROLL */
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* NAVBAR */
+.bg-primary-custom {
+  background: var(--blue);
+}
+
+.nav-fixed {
+  height: 56px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-inner {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+}
+
+.brand-title {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  gap: 18px;
+  margin-left: auto; /* pushes buttons to the right */
+}
+
+.nav-link-item {
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-link-item.active {
+  color: #ffffff;
+}
+
+.nav-link-item:hover {
+  color: #ffffff;
+}
+
+/* LAYOUT */
+.hero-card {
+  max-width: 980px;
+}
+
+.content-wrap {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+/* SHADOW */
+.shadow-soft {
+  box-shadow: 0 6px 14px rgba(16, 24, 40, 0.08);
+  border-radius: var(--card-radius);
+}
+
+/* FORM */
+.form-control,
+.form-select {
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+/* PERKS */
+.perks-title {
+  color: var(--blue);
+}
+
+.perks-badge {
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.perk-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.divider {
+  height: 1px;
+  background: rgba(0, 0, 0, 0.08);
+}
+
+/* FOOTER */
+.footer-link {
+  color: var(--blue);
+  text-decoration: underline;
+}
+/* Make hero CTA button smaller & cleaner */
+.hero-card .btn {
+  font-size: 0.9rem;
+  padding: 0.5rem 1.25rem;
+}
